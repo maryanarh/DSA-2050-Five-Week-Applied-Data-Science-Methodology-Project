@@ -1,0 +1,10 @@
+# Python virtual environments
+venv/
+.venv/
+scripts/venv/
+scripts/.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+scripts/__pycache__/

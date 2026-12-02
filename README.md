@@ -38,3 +38,17 @@ The project emphasises:
 
 **Tetuan City power consumption** — a public dataset of hourly electricity
 consumption for three city zones together with weather covariates.
+<<<<<<< HEAD
+=======
+
+Expected file name:
+
+
+## Independent weather source and SQL integration
+
+Added hourly Open-Meteo Historical Weather API data under `data/external/`, including cloud cover, precipitation, dew point, surface pressure and solar radiation. Provenance, coordinates, units, timezone metadata and limitations are in `data/external/OPEN_METEO_SOURCE.md`; definitions are in `DATA_DICTIONARY.md`. Values are gridded reanalysis/model estimates, not station observations.
+
+SQLite integration is in `data/tetouan_energy_weather.sqlite`. `energy_raw_10min` preserves original rows, `energy_hourly` holds hourly means, `open_meteo_weather_hourly` is the external source table, and `energy_weather_left_join` is the exact timestamp LEFT JOIN. Validation: 52,416 raw records; 8,736 energy hours; 8,736 weather hours; 8,736 joined rows; zero duplicate keys and zero unmatched timestamps. Timestamps were not shifted; exact text-key alignment does not establish source timezone equivalence.
+
+Cloud cover and radiation can help examine solar availability; precipitation may contextualize weather events; dew point and pressure add atmospheric context. These variables are candidate explanatory covariates, not causal evidence. Existing energy-file weather fields were retained without duplicating them in the external extract.
+>>>>>>> fc612b6 (5th commit)

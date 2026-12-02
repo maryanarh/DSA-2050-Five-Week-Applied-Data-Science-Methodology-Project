@@ -1,9 +1,4 @@
 
----
-
-# requirements.txt
-
-```txt
 # --- Core data & maths ---
 numpy>=1.21
 pandas>=1.3
