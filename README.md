@@ -40,14 +40,10 @@ The project emphasises:
 
 ## 2. Setup
 
-<<<<<<< HEAD
+
 **Tetuan City power consumption** — a public dataset of hourly electricity
 consumption for three city zones together with weather covariates.
-<<<<<<< HEAD
-=======
-=======
-Python 3.10 or newer (tested with 3.13).
->>>>>>> cf6d37b (added some changes)
+
 
 ```
 pip install -r requirements.txt
@@ -56,12 +52,9 @@ pip install jupyter      # only if Jupyter is not already installed
 
 ---
 
-## 3. Data provenance
 
-<<<<<<< HEAD
 Cloud cover and radiation can help examine solar availability; precipitation may contextualize weather events; dew point and pressure add atmospheric context. These variables are candidate explanatory covariates, not causal evidence. Existing energy-file weather fields were retained without duplicating them in the external extract.
->>>>>>> fc612b6 (5th commit)
-=======
+
 ### Energy: Tetouan City power consumption
 
 Salam & El Hibaoui (2018), *Power Consumption of Tetouan City*, UCI Machine Learning
@@ -79,10 +72,11 @@ Cloud cover and radiation describe solar availability, precipitation gives
 weather-event context, and dew point and pressure add atmospheric context. They are
 candidate covariates, not causal evidence.
 
-SQLite integration is built into `data/processed/energy.sqlite`: `energy_readings` keeps the
-original 10-minute rows, `weather_hourly` is the external table, `integrated_10min` is a
+SQLite integration is built into `data/processed/energy.sqlite`, `integrated_10min` is a
 view using an exact-key LEFT JOIN, and `integrated_hourly` holds hourly means joined to
-weather. **Validation:** 52,416 raw records; 8,736 energy hours; 8,736 weather hours;
+weather. 
+
+**Validation:** 52,416 raw records; 8,736 energy hours; 8,736 weather hours;
 8,736 joined rows; zero duplicate keys; zero unmatched timestamps. Timestamps were not
 shifted; exact key alignment does not prove both sources use the same time zone.
 
@@ -125,22 +119,8 @@ earlier project work, so it is not a pristine hold-out.
 | **Lesala** | Analysis and modelling lead | Exploratory analysis and charts; peak definition and leakage-safe features; baseline and candidate models; nested validation, sensitivity analysis and block bootstrap |
 | **Nicholas** | Reporting and recommendations lead | Final report; stakeholder recommendations; randomized-experiment protocol and ethics; slides and speaker notes; repository packaging |
 
-<<<<<<< HEAD
 **Shared:** every member reviews all results and can explain the methods and findings.
-
-> **Draft division of work. Confirm or edit it so it matches who actually did what before
-> submission.**
-
-**AI assistance:** an AI assistant (Claude, Anthropic) was used to revise and extend the
-code, run the notebook, and draft the slides, report and READMEs from the group's earlier
-work. Members must verify the content and keep this statement accurate.
 
 ---
 
-## Known open items
 
-Official UCI file comparison · original Open-Meteo retrieval details · group name and
-GitHub link · whether the 10,000-record requirement is accepted for the 52,416-row joined table.
->>>>>>> cf6d37b (added some changes)
-=======
->>>>>>> 9010150 (Update project analysis and documentation)
