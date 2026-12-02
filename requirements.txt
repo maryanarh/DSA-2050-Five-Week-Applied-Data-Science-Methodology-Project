@@ -17,6 +17,3 @@ holidays>=0.13
 ipython>=7.0
 
 # --- Optional: gradient-boosting backends ---
-# The notebook auto-detects these and skips the model gracefully if missing.
-lightgbm>=3.3 ; python_version >= "3.8"
-xgboost>=1.5 ; python_version >= "3.8"
